@@ -7,4 +7,8 @@ build/
 *.cache
 .expo/
 
+check_models.py
+config.js
+__pycache__/
+
 package-lock.json
