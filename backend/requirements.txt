@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+google-generativeai
+networkx
+recipe-scrapers
+python-dotenv
