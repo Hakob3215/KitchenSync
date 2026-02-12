@@ -1,4 +1,3 @@
-# filepath: c:\Users\hataj\Projects\Portfolio\DubHub\backend\main.py
 from fastapi import FastAPI
 
 app = FastAPI(title="KitchenSync Architect")
